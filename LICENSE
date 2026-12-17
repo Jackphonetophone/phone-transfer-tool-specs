@@ -1,0 +1,14 @@
+This dataset (the CSV files under data/ and the transcription tables in README.md) is
+licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+Full legal text: https://creativecommons.org/licenses/by/4.0/legalcode
+Human-readable summary: https://creativecommons.org/licenses/by/4.0/deed.en
+
+Attribution requirement: include a link to this repository.
+
+The editorial ranking, scores and prose analysis published at phone-to-phone.com are
+separately maintained and are not covered by this licence. The scores reproduced in
+data/tools.csv are included for context and are opinion, not data.
+
+Note for GitHub: if you prefer, skip this file and use the repository's
+"Choose a license template" picker to add the canonical CC BY 4.0 text. Do not keep both.
